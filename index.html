@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luna Accessories — Qolbaq Kataloqu</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --pink:#f2a7c3;
+  --pink2:#e8879f;
+  --gold:#d4a853;
+  --bg:#fdf8f5;
+  --bg2:#faf3ee;
+  --dark:#1a1015;
+  --text:#3a2535;
+  --muted:#9a7d8a;
+  --border:rgba(242,167,195,0.25);
+  --card:#fff;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-thumb{background:var(--pink)}
+
+/* BG PATTERN */
+body::after{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle, rgba(242,167,195,0.08) 1px, transparent 1px);
+  background-size:28px 28px;
+}
+
+/* NAV */
+nav{
+  position:fixed;top:0;width:100%;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 6%;
+  background:rgba(253,248,245,0.92);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border)
+}
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:1.4rem;font-weight:400;
+  color:var(--dark);text-decoration:none;
+  letter-spacing:.05em
+}
+.logo span{color:var(--pink2);font-style:italic}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.78rem;letter-spacing:.08em;transition:color .2s;font-weight:400}
+.nav-links a:hover{color:var(--pink2)}
+.nav-btn{
+  background:var(--dark);color:#fff;
+  padding:9px 22px;font-size:.72rem;letter-spacing:.08em;
+  text-decoration:none;transition:all .2s;font-weight:500
+}
+.nav-btn:hover{background:var(--pink2)}
+
+/* HERO */
+.hero{
+  min-height:100vh;display:flex;align-items:center;
+  padding:100px 6% 60px;position:relative;z-index:1;
+  gap:60px
+}
+.hero-left{flex:1;max-width:520px}
+.hero-right{flex:1;display:flex;align-items:center;justify-content:center}
+
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(242,167,195,0.12);border:1px solid var(--border);
+  padding:5px 14px;margin-bottom:24px;
+  font-size:.67rem;letter-spacing:.15em;text-transform:uppercase;color:var(--pink2)
+}
+h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.4rem,4.5vw,3.8rem);
+  font-weight:400;line-height:1.1;margin-bottom:20px;
+  color:var(--dark)
+}
+h1 em{font-style:italic;color:var(--pink2)}
+.hero-desc{color:var(--muted);font-size:.92rem;line-height:1.8;margin-bottom:32px;font-weight:300}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-dark{background:var(--dark);color:#fff;padding:13px 30px;font-size:.75rem;letter-spacing:.08em;text-decoration:none;transition:all .2s;display:inline-block;font-weight:500}
+.btn-dark:hover{background:var(--pink2);transform:translateY(-2px)}
+.btn-light{background:transparent;color:var(--dark);border:1.5px solid var(--dark);padding:13px 30px;font-size:.75rem;letter-spacing:.08em;text-decoration:none;transition:all .2s;display:inline-block;font-weight:400}
+.btn-light:hover{border-color:var(--pink2);color:var(--pink2)}
+
+/* HERO BRACELET SHOWCASE */
+.bracelet-showcase{
+  position:relative;width:380px;height:380px
+}
+.bs-circle{
+  position:absolute;border-radius:50%;
+  border:1.5px solid var(--border);
+}
+.bs-c1{width:380px;height:380px;top:0;left:0;animation:rotate1 20s linear infinite}
+.bs-c2{width:280px;height:280px;top:50px;left:50px;animation:rotate1 15s linear infinite reverse}
+.bs-c3{width:180px;height:180px;top:100px;left:100px;background:rgba(242,167,195,0.06)}
+
+@keyframes rotate1{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+
+.bs-center{
+  position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  width:130px;height:130px;
+  background:linear-gradient(135deg,#fff,var(--bg2));
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 40px rgba(242,167,195,0.3);
+  border:1px solid var(--border);
+  font-size:3rem
+}
+
+/* Bracelet dots on circle */
+.bs-dot{
+  position:absolute;width:10px;height:10px;
+  border-radius:50%;background:var(--pink);
+  box-shadow:0 0 8px rgba(242,167,195,0.6)
+}
+
+.hero-stats{display:flex;gap:32px;margin-top:36px;padding-top:28px;border-top:1px solid var(--border)}
+.hs-n{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--dark);line-height:1}
+.hs-l{font-size:.67rem;color:var(--muted);letter-spacing:.08em;margin-top:3px;text-transform:uppercase}
+
+/* DIVIDER */
+.dv{border:none;height:1px;background:linear-gradient(90deg,transparent,var(--border),transparent)}
+
+section{padding:80px 6%;position:relative;z-index:1}
+
+/* SECTION HEADER */
+.sec-header{text-align:center;margin-bottom:50px}
+.sec-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--pink2);margin-bottom:10px;display:flex;align-items:center;justify-content:center;gap:12px}
+.sec-tag::before,.sec-tag::after{content:'';width:30px;height:1px;background:var(--pink);opacity:.5}
+.sec-title{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:400;color:var(--dark);margin-bottom:10px}
+.sec-title em{font-style:italic;color:var(--pink2)}
+.sec-sub{color:var(--muted);font-size:.88rem;font-weight:300;max-width:440px;margin:0 auto;line-height:1.7}
+
+/* CATALOG FILTERS */
+.filters{
+  display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:40px
+}
+.filter-btn{
+  background:transparent;border:1.5px solid var(--border);
+  color:var(--muted);padding:8px 20px;font-size:.72rem;
+  letter-spacing:.08em;cursor:pointer;transition:all .2s;
+  font-family:'DM Sans',sans-serif
+}
+.filter-btn.active,.filter-btn:hover{
+  background:var(--dark);color:#fff;border-color:var(--dark)
+}
+
+/* CATALOG GRID */
+.catalog-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:24px
+}
+.product-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  overflow:hidden;
+  transition:transform .3s,box-shadow .3s;
+  cursor:pointer
+}
+.product-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 20px 50px rgba(242,167,195,0.2)
+}
+
+/* BRACELET SVG ILLUSTRATION */
+.product-img{
+  height:220px;
+  display:flex;align-items:center;justify-content:center;
+  position:relative;overflow:hidden;
+}
+.bracelet-svg{width:160px;height:160px;transition:transform .4s}
+.product-card:hover .bracelet-svg{transform:scale(1.08) rotate(5deg)}
+
+.product-info{padding:20px}
+.product-cat{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--pink2);margin-bottom:5px}
+.product-name{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:400;color:var(--dark);margin-bottom:6px}
+.product-desc{font-size:.74rem;color:var(--muted);line-height:1.6;margin-bottom:14px;font-weight:300}
+.product-footer{display:flex;align-items:center;justify-content:space-between}
+.product-price{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--dark);font-weight:600}
+.product-price span{font-size:.7rem;color:var(--muted);font-family:'DM Sans',sans-serif;font-weight:300}
+.add-btn{
+  background:var(--dark);color:#fff;
+  border:none;padding:8px 16px;font-size:.68rem;
+  letter-spacing:.08em;cursor:pointer;transition:all .2s;
+  font-family:'DM Sans',sans-serif
+}
+.add-btn:hover{background:var(--pink2)}
+
+.badge-new{
+  position:absolute;top:14px;right:14px;
+  background:var(--pink2);color:#fff;
+  padding:3px 10px;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;
+  font-weight:500
+}
+.badge-sale{
+  position:absolute;top:14px;right:14px;
+  background:var(--gold);color:#fff;
+  padding:3px 10px;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase
+}
+
+/* ABOUT STRIP */
+.about-strip{
+  background:var(--dark);color:#fff;
+  padding:60px 6%;display:flex;gap:60px;align-items:center;
+  position:relative;z-index:1
+}
+.as-left{flex:1}
+.as-left h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:400;margin-bottom:16px;line-height:1.2}
+.as-left h2 em{font-style:italic;color:var(--pink)}
+.as-left p{color:rgba(255,255,255,0.55);font-size:.88rem;line-height:1.8;font-weight:300;max-width:420px}
+.as-right{display:flex;gap:40px;flex-shrink:0}
+.as-stat{text-align:center}
+.as-n{font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--pink);line-height:1;margin-bottom:4px}
+.as-l{font-size:.65rem;color:rgba(255,255,255,0.4);letter-spacing:.12em;text-transform:uppercase}
+
+/* HOW IT WORKS */
+.how-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1px;background:var(--border);border:1px solid var(--border);
+  margin-top:10px
+}
+.how-step{background:var(--bg);padding:32px 24px;text-align:center;transition:background .25s}
+.how-step:hover{background:var(--card)}
+.how-num{
+  width:40px;height:40px;border-radius:50%;
+  background:rgba(242,167,195,0.1);border:1.5px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 16px;
+  font-family:'Playfair Display',serif;font-size:.9rem;color:var(--pink2)
+}
+.how-title{font-family:'Playfair Display',serif;font-size:.95rem;font-weight:600;color:var(--dark);margin-bottom:8px}
+.how-desc{font-size:.74rem;color:var(--muted);line-height:1.6;font-weight:300}
+
+/* CONTACT */
+.contact-wrap{
+  max-width:600px;margin:0 auto;text-align:center
+}
+.contact-items{display:flex;flex-direction:column;gap:10px;margin:30px 0}
+.contact-item{
+  display:flex;align-items:center;gap:14px;
+  background:var(--card);border:1px solid var(--border);
+  padding:14px 20px;text-decoration:none;color:var(--text);
+  transition:border-color .2s;text-align:left
+}
+.contact-item:hover{border-color:var(--pink2)}
+.ci-icon{font-size:1.1rem;width:20px;text-align:center}
+.ci-text{font-size:.82rem}
+
+/* FOOTER */
+footer{
+  background:var(--dark);padding:30px 6%;
+  display:flex;align-items:center;justify-content:space-between;
+  position:relative;z-index:1
+}
+.f-logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;letter-spacing:.05em}
+.f-logo span{color:var(--pink);font-style:italic}
+.f-copy{font-size:.68rem;color:rgba(255,255,255,0.3)}
+.f-made{font-size:.65rem;color:rgba(255,255,255,0.2)}
+.f-made b{color:var(--pink);opacity:.8}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.rv.on{opacity:1;transform:none}
+
+/* TOAST */
+.toast{
+  position:fixed;bottom:24px;right:24px;
+  background:var(--dark);color:#fff;
+  padding:12px 24px;border-left:3px solid var(--pink);
+  font-size:.78rem;z-index:9999;
+  display:none;animation:toastIn .3s ease
+}
+@keyframes toastIn{from{transform:translateX(100%);opacity:0}to{transform:translateX(0);opacity:1}}
+
+@media(max-width:768px){
+  .hero{flex-direction:column;padding-top:90px;gap:30px;text-align:center}
+  .hero-btns{justify-content:center}
+  .hero-stats{justify-content:center}
+  .bracelet-showcase{width:260px;height:260px}
+  .bs-c1{width:260px;height:260px}
+  .bs-c2{width:190px;height:190px;top:35px;left:35px}
+  .bs-c3{width:120px;height:120px;top:70px;left:70px}
+  .about-strip{flex-direction:column;gap:30px}
+  .how-grid{grid-template-columns:1fr 1fr}
+  nav .nav-links{display:none}
+  footer{flex-direction:column;gap:8px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<div class="toast" id="toast">🛍️ Məhsul səbətə əlavə edildi!</div>
+
+<nav>
+  <a href="#" class="logo">Luna<span>.</span>az</a>
+  <ul class="nav-links">
+    <li><a href="#catalog">Katalog</a></li>
+    <li><a href="#about">Haqqımızda</a></li>
+    <li><a href="#how">Sifariş</a></li>
+    <li><a href="#contact">Əlaqə</a></li>
+  </ul>
+  <a href="#contact" class="nav-btn">Sifariş Ver</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left rv">
+    <div class="hero-tag">✦ El işi qolbaqlar</div>
+    <h1>Hər Biləkdə<br>Bir <em>Hekayə</em></h1>
+    <p class="hero-desc">Öz əllərimlə hazırladığım unikal qolbaqlar. Hər parça xüsusi, hər detal düşünülmüş. Sənin üçün, sənin stilinə uyğun.</p>
+    <div class="hero-btns">
+      <a href="#catalog" class="btn-dark">Kataloqa Bax</a>
+      <a href="#contact" class="btn-light">Xüsusi Sifariş</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="hs-n">120+</div><div class="hs-l">Satılan</div></div>
+      <div><div class="hs-n">100%</div><div class="hs-l">El işi</div></div>
+      <div><div class="hs-n">2 gün</div><div class="hs-l">Çatdırılma</div></div>
+    </div>
+  </div>
+  <div class="hero-right rv">
+    <div class="bracelet-showcase">
+      <div class="bs-c1"></div>
+      <div class="bs-c2"></div>
+      <div class="bs-c3"></div>
+      <div class="bs-center">💎</div>
+      <!-- Dots -->
+      <div class="bs-dot" style="top:5px;left:185px"></div>
+      <div class="bs-dot" style="top:50px;left:340px;background:var(--gold)"></div>
+      <div class="bs-dot" style="bottom:30px;left:20px;background:#c9a96e"></div>
+      <div class="bs-dot" style="top:200px;right:5px;width:7px;height:7px"></div>
+    </div>
+  </div>
+</section>
+
+<hr class="dv">
+
+<!-- CATALOG -->
+<section id="catalog">
+  <div class="sec-header rv">
+    <div class="sec-tag">Kataloq</div>
+    <h2 class="sec-title">Seçilmiş <em>Kolleksiya</em></h2>
+    <p class="sec-sub">Hər qolbaq sıfırdan hazırlanır. Ölçü istəyinizə uyğun düzəldilir.</p>
+  </div>
+
+  <div class="filters rv">
+    <button class="filter-btn active" onclick="filterProducts('all',this)">Hamısı</button>
+    <button class="filter-btn" onclick="filterProducts('boncuq',this)">Boncuq</button>
+    <button class="filter-btn" onclick="filterProducts('macrame',this)">Makrame</button>
+    <button class="filter-btn" onclick="filterProducts('metal',this)">Metal</button>
+    <button class="filter-btn" onclick="filterProducts('charm',this)">Charm</button>
+  </div>
+
+  <div class="catalog-grid rv" id="catalogGrid">
+
+    <!-- 1 -->
+    <div class="product-card" data-cat="boncuq">
+      <div class="product-img" style="background:linear-gradient(135deg,#fdf0f5,#fae0ea)">
+        <div class="badge-new">Yeni</div>
+        <svg class="bracelet-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="80" r="55" fill="none" stroke="#f2a7c3" stroke-width="1" stroke-dasharray="4,4" opacity=".4"/>
+          <circle cx="80" cy="80" r="45" fill="none" stroke="#e8879f" stroke-width="2.5"/>
+          <!-- Beads -->
+          <circle cx="80" cy="35" r="7" fill="#f2a7c3"/>
+          <circle cx="111" cy="49" r="6" fill="#e8879f"/>
+          <circle cx="125" cy="80" r="7" fill="#f2a7c3"/>
+          <circle cx="111" cy="111" r="6" fill="#d4a853"/>
+          <circle cx="80" cy="125" r="7" fill="#f2a7c3"/>
+          <circle cx="49" cy="111" r="6" fill="#e8879f"/>
+          <circle cx="35" cy="80" r="7" fill="#f2a7c3"/>
+          <circle cx="49" cy="49" r="6" fill="#d4a853"/>
+          <!-- Center charm -->
+          <polygon points="80,65 85,76 97,76 87,83 91,95 80,87 69,95 73,83 63,76 75,76" fill="#d4a853" opacity=".8"/>
+        </svg>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Boncuq</div>
+        <div class="product-name">Rozé Ulduz</div>
+        <div class="product-desc">Çek kristalı, qızılı ulduz charm, elastik ip. Hər biləyə uyğun.</div>
+        <div class="product-footer">
+          <div class="product-price">12 ₼ <span>/ədəd</span></div>
+          <button class="add-btn" onclick="addToCart()">+ Sifariş</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="product-card" data-cat="macrame">
+      <div class="product-img" style="background:linear-gradient(135deg,#fdf5e8,#f5e6c8)">
+        <svg class="bracelet-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="80" r="45" fill="none" stroke="#d4a853" stroke-width="3"/>
+          <!-- Macrame pattern -->
+          <path d="M80,35 Q95,50 80,65 Q65,50 80,35" fill="#d4a853" opacity=".6"/>
+          <path d="M125,80 Q110,95 95,80 Q110,65 125,80" fill="#c9943e" opacity=".6"/>
+          <path d="M80,125 Q65,110 80,95 Q95,110 80,125" fill="#d4a853" opacity=".6"/>
+          <path d="M35,80 Q50,65 65,80 Q50,95 35,80" fill="#c9943e" opacity=".6"/>
+          <!-- Knots -->
+          <circle cx="80" cy="50" r="5" fill="#c9943e"/>
+          <circle cx="110" cy="80" r="5" fill="#d4a853"/>
+          <circle cx="80" cy="110" r="5" fill="#c9943e"/>
+          <circle cx="50" cy="80" r="5" fill="#d4a853"/>
+          <circle cx="80" cy="80" r="8" fill="#e8c878" opacity=".7"/>
+        </svg>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Makrame</div>
+        <div class="product-name">Qızıl Düyün</div>
+        <div class="product-desc">Əl toxuması makrame, qızılı keçid, tənzimlənən ölçü.</div>
+        <div class="product-footer">
+          <div class="product-price">18 ₼ <span>/ədəd</span></div>
+          <button class="add-btn" onclick="addToCart()">+ Sifariş</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="product-card" data-cat="metal">
+      <div class="product-img" style="background:linear-gradient(135deg,#f0f0f5,#e0e0ee)">
+        <div class="badge-sale">−20%</div>
+        <svg class="bracelet-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="80" r="48" fill="none" stroke="#9090b0" stroke-width="4"/>
+          <circle cx="80" cy="80" r="44" fill="none" stroke="#c0c0d8" stroke-width="1" opacity=".5"/>
+          <!-- Metal links -->
+          <rect x="73" y="30" width="14" height="10" rx="5" fill="#a0a0c0"/>
+          <rect x="118" y="56" width="14" height="10" rx="5" fill="#9090b0" transform="rotate(60,125,61)"/>
+          <rect x="118" y="94" width="14" height="10" rx="5" fill="#a0a0c0" transform="rotate(120,125,99)"/>
+          <rect x="73" y="120" width="14" height="10" rx="5" fill="#9090b0"/>
+          <rect x="28" y="94" width="14" height="10" rx="5" fill="#a0a0c0" transform="rotate(-120,35,99)"/>
+          <rect x="28" y="56" width="14" height="10" rx="5" fill="#9090b0" transform="rotate(-60,35,61)"/>
+          <!-- Center stone -->
+          <circle cx="80" cy="80" r="12" fill="#7070a0" opacity=".7"/>
+          <circle cx="80" cy="80" r="7" fill="#c0c0e0"/>
+          <circle cx="77" cy="77" r="2" fill="white" opacity=".6"/>
+        </svg>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Metal</div>
+        <div class="product-name">Gümüş Zəncir</div>
+        <div class="product-desc">Paslanmaz polad, sülb zamanlı, ölçü tənzimlənə bilər.</div>
+        <div class="product-footer">
+          <div class="product-price">24 ₼ <span style="text-decoration:line-through;color:#ccc">30 ₼</span></div>
+          <button class="add-btn" onclick="addToCart()">+ Sifariş</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="product-card" data-cat="charm">
+      <div class="product-img" style="background:linear-gradient(135deg,#f5f0fd,#ead5f5)">
+        <div class="badge-new">Yeni</div>
+        <svg class="bracelet-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="80" r="45" fill="none" stroke="#b08ad4" stroke-width="2.5"/>
+          <!-- Charms hanging -->
+          <circle cx="80" cy="35" r="6" fill="#c9a0e0"/>
+          <line x1="80" y1="41" x2="80" y2="55" stroke="#b08ad4" stroke-width="1.5"/>
+          <polygon points="80,55 86,65 80,70 74,65" fill="#d4b0f0"/>
+
+          <circle cx="119" cy="59" r="5" fill="#c9a0e0"/>
+          <line x1="115" y1="63" x2="108" y2="73" stroke="#b08ad4" stroke-width="1.5"/>
+          <circle cx="105" cy="77" r="6" fill="#e8d0ff"/>
+
+          <circle cx="119" cy="101" r="5" fill="#c9a0e0"/>
+          <line x1="115" y1="97" x2="108" y2="87" stroke="#b08ad4" stroke-width="1.5"/>
+          <text x="100" y="86" font-size="14" fill="#b08ad4">♡</text>
+
+          <circle cx="41" cy="59" r="5" fill="#c9a0e0"/>
+          <line x1="45" y1="63" x2="52" y2="73" stroke="#b08ad4" stroke-width="1.5"/>
+          <text x="46" y="85" font-size="14" fill="#c9a0e0">✦</text>
+
+          <circle cx="80" cy="80" r="10" fill="#d4b0f0" opacity=".6"/>
+          <text x="74" y="85" font-size="14" fill="#9060c0">🌙</text>
+        </svg>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Charm</div>
+        <div class="product-name">Ay & Ulduz</div>
+        <div class="product-desc">Bənövşəyi ip üzərində ay, ulduz, ürək charmlər. Xüsusi hədiyyə qutusu ilə.</div>
+        <div class="product-footer">
+          <div class="product-price">22 ₼ <span>/ədəd</span></div>
+          <button class="add-btn" onclick="addToCart()">+ Sifariş</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="product-card" data-cat="boncuq">
+      <div class="product-img" style="background:linear-gradient(135deg,#f0fdf5,#d5f0e0)">
+        <svg class="bracelet-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="80" r="45" fill="none" stroke="#60b880" stroke-width="2"/>
+          <!-- Green beads -->
+          <circle cx="80" cy="35" r="8" fill="#60c880"/>
+          <circle cx="109" cy="51" r="6" fill="#40a060"/>
+          <circle cx="122" cy="80" r="8" fill="#80d8a0"/>
+          <circle cx="109" cy="109" r="6" fill="#60b880"/>
+          <circle cx="80" cy="122" r="8" fill="#40a060"/>
+          <circle cx="51" cy="109" r="6" fill="#80d8a0"/>
+          <circle cx="38" cy="80" r="8" fill="#60c880"/>
+          <circle cx="51" cy="51" r="6" fill="#40a060"/>
+          <!-- Small accent beads -->
+          <circle cx="95" cy="38" r="4" fill="#d4a853"/>
+          <circle cx="118" cy="65" r="4" fill="#d4a853"/>
+          <circle cx="118" cy="95" r="4" fill="#d4a853"/>
+          <circle cx="95" cy="118" r="4" fill="#d4a853"/>
+          <circle cx="65" cy="118" r="4" fill="#d4a853"/>
+          <circle cx="42" cy="95" r="4" fill="#d4a853"/>
+          <circle cx="42" cy="65" r="4" fill="#d4a853"/>
+          <circle cx="65" cy="38" r="4" fill="#d4a853"/>
+          <circle cx="80" cy="80" r="9" fill="#40a060" opacity=".5"/>
+          <text x="74" y="85" font-size="13" fill="#fff">🌿</text>
+        </svg>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Boncuq</div>
+        <div class="product-name">Yaşıl Təbiət</div>
+        <div class="product-desc">Jade daşı, qızılı ayırıcılar, doğal toxuma ip. Rahatlıq & stil.</div>
+        <div class="product-footer">
+          <div class="product-price">16 ₼ <span>/ədəd</span></div>
+          <button class="add-btn" onclick="addToCart()">+ Sifariş</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="product-card" data-cat="macrame">
+      <div class="product-img" style="background:linear-gradient(135deg,#fdf8f0,#f5ead0)">
+        <svg class="bracelet-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="80" r="45" fill="none" stroke="#c09050" stroke-width="2.5"/>
+          <circle cx="80" cy="80" r="40" fill="none" stroke="#e0b870" stroke-width="1" stroke-dasharray="3,6" opacity=".6"/>
+          <!-- Woven pattern -->
+          <path d="M80,35 L88,55 L80,45 L72,55 Z" fill="#c09050"/>
+          <path d="M125,80 L105,88 L115,80 L105,72 Z" fill="#d4a853"/>
+          <path d="M80,125 L72,105 L80,115 L88,105 Z" fill="#c09050"/>
+          <path d="M35,80 L55,72 L45,80 L55,88 Z" fill="#d4a853"/>
+          <!-- Center -->
+          <circle cx="80" cy="80" r="14" fill="none" stroke="#c09050" stroke-width="2"/>
+          <circle cx="80" cy="80" r="7" fill="#d4b870"/>
+          <!-- Beads at corners -->
+          <circle cx="80" cy="38" r="5" fill="#d4a853"/>
+          <circle cx="122" cy="80" r="5" fill="#c09050"/>
+          <circle cx="80" cy="122" r="5" fill="#d4a853"/>
+          <circle cx="38" cy="80" r="5" fill="#c09050"/>
+        </svg>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Makrame</div>
+        <div class="product-name">Boho Günəşi</div>
+        <div class="product-desc">Bohem stil, şabalıdı ip, mis keçid. Yay kolleksiyasının ən seviləni.</div>
+        <div class="product-footer">
+          <div class="product-price">20 ₼ <span>/ədəd</span></div>
+          <button class="add-btn" onclick="addToCart()">+ Sifariş</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="dv">
+
+<!-- ABOUT STRIP -->
+<div class="about-strip rv" id="about">
+  <div class="as-left">
+    <h2>Hər Qolbaq<br><em>Əlimin İzi</em></h2>
+    <p>Mən Aytən — tələbə, qolbaq ustası. Hər parçanı öz əllərimlə hazırlayıram. Sifariş verəndə adınızı, rənginizi, stilinizi söyləyin — sizin üçün xüsusi birini düzəldim.</p>
+  </div>
+  <div class="as-right">
+    <div class="as-stat"><div class="as-n">120+</div><div class="as-l">Satılan</div></div>
+    <div class="as-stat"><div class="as-n">98%</div><div class="as-l">Məmnunluq</div></div>
+    <div class="as-stat"><div class="as-n">2 gün</div><div class="as-l">Hazırlıq</div></div>
+  </div>
+</div>
+
+<hr class="dv">
+
+<!-- HOW TO ORDER -->
+<section id="how">
+  <div class="sec-header rv">
+    <div class="sec-tag">Sifariş</div>
+    <h2 class="sec-title">Necə <em>Sifariş</em> Vermək?</h2>
+    <p class="sec-sub">4 sadə addımda qolbağınız sizə çatır</p>
+  </div>
+  <div class="how-grid rv">
+    <div class="how-step">
+      <div class="how-num">1</div>
+      <div class="how-title">Seç</div>
+      <div class="how-desc">Kataloqdan bəyəndiyiniz modeli seçin. Rəng variantları var.</div>
+    </div>
+    <div class="how-step">
+      <div class="how-num">2</div>
+      <div class="how-title">Yazın</div>
+      <div class="how-desc">Instagram və ya WhatsApp-dan biləyinizin ölçüsü ilə bizimlə əlaqə saxlayın.</div>
+    </div>
+    <div class="how-step">
+      <div class="how-num">3</div>
+      <div class="how-title">Hazırlanır</div>
+      <div class="how-desc">2 iş günündə əl ilə hazırlayıb sizə çatdırırıq. Bakı daxili pulsuz!</div>
+    </div>
+    <div class="how-step">
+      <div class="how-num">4</div>
+      <div class="how-title">Zövq alın</div>
+      <div class="how-desc">Xüsusi qutuda, zərif şəkildə əlinizə çatır. Hədiyyə üçün ideal.</div>
+    </div>
+  </div>
+</section>
+
+<hr class="dv">
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-wrap rv">
+    <div class="sec-header">
+      <div class="sec-tag">Əlaqə</div>
+      <h2 class="sec-title">Sifariş <em>Ver</em></h2>
+      <p class="sec-sub">Xüsusi rəng, ölçü, dizayn istəyirsinizsə — yazın, birlikdə fikirləşək!</p>
+    </div>
+    <div class="contact-items">
+      <a class="contact-item" href="#">
+        <span class="ci-icon">📸</span>
+        <span class="ci-text">Instagram: @luna.accessories.az</span>
+      </a>
+      <a class="contact-item" href="#">
+        <span class="ci-icon">💬</span>
+        <span class="ci-text">WhatsApp: +994 xx xxx xx xx</span>
+      </a>
+      <a class="contact-item" href="#">
+        <span class="ci-icon">📦</span>
+        <span class="ci-text">Bakı daxili pulsuz çatdırılma · Ölkə daxili 3-5 gün</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">Luna<span>.</span>az</div>
+  <div class="f-copy">© 2025 Luna Accessories. El işi, ürəkdən.</div>
+  <div class="f-made">Sayt: <b>Nexa Industries</b></div>
+</footer>
+<div style="text-align:center;padding:10px;background:var(--dark);font-size:.6rem;letter-spacing:.2em;color:rgba(255,255,255,0.15);text-transform:uppercase;border-top:1px solid rgba(255,255,255,0.05)">POWERED BY NEXA INDUSTRIES</div>
+
+<script>
+// Reveal
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach((e,i)=>{if(e.isIntersecting) setTimeout(()=>e.target.classList.add('on'),i*70)});
+},{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+
+// Filter
+function filterProducts(cat, btn){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.product-card').forEach(card=>{
+    if(cat==='all' || card.dataset.cat===cat){
+      card.style.display='';
+    } else {
+      card.style.display='none';
+    }
+  });
+}
+
+// Add to cart
+function addToCart(){
+  const t = document.getElementById('toast');
+  t.style.display='block';
+  setTimeout(()=>t.style.display='none',2500);
+}
+</script>
+</body>
+</html>
